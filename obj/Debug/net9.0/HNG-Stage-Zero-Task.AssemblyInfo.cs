@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HNG-Stage-Zero-Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c01635980e2e061cdb692705affc5767303f27b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("HNG-Stage-Zero-Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HNG-Stage-Zero-Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

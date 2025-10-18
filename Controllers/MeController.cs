@@ -16,14 +16,14 @@ namespace HNG_Stage_Zero_Task.Controllers
 
 			var response = new ProfileResponse
 			{
-				User = new User
+				user = new User
 				{
 					Name = "Apha-Base",
 					Email = "oriolowomustapha@gmail.com",
 					Stack = "ASP.NET Core, C#"
 				},
-				TimeStamp = utcNow.ToString("o"),
-				Fact = catFact
+				timestamp = utcNow.ToString("o"),
+				fact = catFact
 			};
 
 			return Results.Ok(response);

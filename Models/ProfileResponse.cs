@@ -2,9 +2,9 @@
 {
 	public class ProfileResponse
 	{
-		public string Status { get; set; } = "Success";
-		public User User { get; set; }
-		public string TimeStamp { get; set; }
-		public string Fact { get; set; }
+		public string status { get; set; } = "success";
+		public User user { get; set; }
+		public string timestamp { get; set; }
+		public string fact { get; set; }
 	}
 }
